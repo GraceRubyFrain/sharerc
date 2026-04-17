@@ -1,0 +1,27 @@
+export PATH="/opt/homebrew/bin:$PATH"
+export PATH="$HOME/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+
+pyenv() {
+  export PYENV_ROOT="$HOME/.pyenv"
+  export PATH="$PYENV_ROOT/bin:$PATH"
+  eval "$(command pyenv init -)"
+  pyenv "$@"
+}
+
+rbenv() {
+  eval "$(command rbenv init -)"
+  rbenv "$@"
+}
+
+export CLICOLOR=1
+export LSCOLORS="Exbxcxdxbxegedabagacad"
+
+alias ll='ls -lahG'
+alias la='ls -A'
+alias l='ls -CF'
+alias grep='grep --color=auto'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias python='python3'
+alias pip='pip3'
